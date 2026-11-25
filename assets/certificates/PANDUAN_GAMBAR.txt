@@ -1,0 +1,5 @@
+Tempatkan file gambar sertifikat Anda di folder ini:
+1. bnsp-program-analyst.jpg (untuk Sertifikat BNSP Program Analyst)
+2. toefl-prediction.jpg (untuk Sertifikat TOEFL Prediction)
+3. erp-odoo.jpg (untuk Sertifikat Uji Profisiensi ERP Odoo)
+4. bootcamp-software-dev.jpg (untuk Sertifikat IT Bootcamp)

@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Ihsan Rafi Ardhiansyah | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#0ea5e9',
+                        darkBg: '#0f172a',
+                        cardBg: '#1e293b'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & Lucide Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-card bg-opacity-80 transition-all border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight flex items-center gap-2">
+                <span class="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-600 to-cyan-400 flex items-center justify-center text-white text-sm font-black shadow-lg shadow-blue-500/30">IR</span>
+                <span class="gradient-text font-extrabold hidden sm:inline">Ihsan Rafi</span>
+            </a>
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-blue-400 transition-colors">Tentang</a>
+                <a href="#experience" class="hover:text-blue-400 transition-colors">Pengalaman</a>
+                <a href="#projects" class="hover:text-blue-400 transition-colors">Proyek</a>
+                <a href="#skills" class="hover:text-blue-400 transition-colors">Keahlian</a>
+                <a href="#education" class="hover:text-blue-400 transition-colors">Pendidikan</a>
+                <a href="#certifications" class="hover:text-blue-400 transition-colors">Sertifikasi</a>
+                <a href="#contact" class="hover:text-blue-400 transition-colors">Kontak</a>
+            </div>
+            <a href="mailto:kingrafi836@gmail.com" class="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-medium rounded-full bg-blue-600 hover:bg-blue-500 text-white transition-all shadow-md shadow-blue-600/30">
+                <i data-lucide="mail" class="w-4 h-4"></i> Hubungi Saya
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-24 pb-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Glow Orbs Background -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/3 left-1/3 -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-purple-600/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/60 text-xs sm:text-sm text-cyan-400 mb-6 font-medium shadow-inner">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                <span>Lulusan S1 Sistem Informasi • Open to Work</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-tight mb-4">
+                Halo, Saya <br class="sm:hidden">
+                <span class="gradient-text">Muhammad Ihsan Rafi Ardhiansyah.</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-300 font-medium mb-4">
+                Technical Writer & Quality Assurance Enthusiast
+            </p>
+            <p class="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto leading-relaxed mb-8">
+                Lulusan S1 Sistem Informasi dari Universitas Bina Sarana Informatika dengan pengalaman magang sebagai Web Developer Intern. Berorientasi pada pemecahan masalah bisnis melalui solusi software yang efisien, terstruktur, dan teruji kualitasnya.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="#projects" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium transition-all shadow-lg shadow-blue-600/30 flex items-center gap-2">
+                    <i data-lucide="layers" class="w-4 h-4"></i> Lihat Portofolio
+                </a>
+                <a href="#certifications" class="px-6 py-3 rounded-xl glass-card hover:bg-slate-800 text-slate-200 font-medium transition-all flex items-center gap-2">
+                    <i data-lucide="award" class="w-4 h-4 text-yellow-400"></i> Lihat Sertifikasi
+                </a>
+            </div>
+
+            <!-- Fast Stats -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-16 max-w-3xl mx-auto pt-8 border-t border-slate-800/80 text-left">
+                <div class="p-4 glass-card rounded-xl">
+                    <div class="text-2xl font-bold text-white mb-0.5">3.47</div>
+                    <div class="text-xs text-slate-400">IPK S1 Sistem Informasi</div>
+                </div>
+                <div class="p-4 glass-card rounded-xl">
+                    <div class="text-2xl font-bold text-cyan-400 mb-0.5">BNSP</div>
+                    <div class="text-xs text-slate-400">Certified Program Analyst</div>
+                </div>
+                <div class="p-4 glass-card rounded-xl">
+                    <div class="text-2xl font-bold text-blue-400 mb-0.5">6 Bulan</div>
+                    <div class="text-xs text-slate-400">Web Developern Intern C# & ERP</div>
+                </div>
+                <div class="p-4 glass-card rounded-xl">
+                    <div class="text-2xl font-bold text-emerald-400 mb-0.5">Full Stack</div>
+                    <div class="text-xs text-slate-400">Frontend, Backend & QA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-2">Profil Singkat</h2>
+            <h3 class="text-3xl font-extrabold text-white">Tentang Saya</h3>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 items-stretch">
+            <div class="md:col-span-2 glass-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+                <div class="space-y-4 text-slate-300 leading-relaxed text-sm sm:text-base">
+                    <p>
+                        Saya merupakan lulusan <strong>S1 Program Studi Sistem Informasi</strong>, Fakultas Teknik Informatika dari <strong>Universitas Bina Sarana Informatika</strong>. Saya memiliki ketertarikan tinggi pada dunia rekayasa perangkat lunak, terutama dalam lingkup <strong>Software Development (Front-end & Back-end)</strong> serta <strong>Quality Assurance (QA)</strong>.
+                    </p>
+                    <p>
+                        Dengan pemahaman kuat mengenai analisis sistem dan perancangan perangkat lunak berbasis objek (OOP), saya terbiasa menerjemahkan kebutuhan klien menjadi solusi teknis yang tepat guna. Selama magang di <strong>PT. Profescipta Wahanateknik</strong>, saya memperluas keahlian teknis dengan mempelajari ekosistem <strong>C# dan Framework</strong> serta membina komunikasi profesional antar tim demi kesuksesan proyek.
+                    </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-slate-700/60 flex flex-wrap gap-6 text-sm text-slate-400">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-blue-400"></i>
+                        <span>Bekasi, Jawa Barat</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4 text-cyan-400"></i>
+                        <span>kingrafi836@gmail.com</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i>
+                        <span>0895-2843-3127</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Strengths Card -->
+            <div class="glass-card rounded-2xl p-6 sm:p-8 flex flex-col justify-center space-y-6 border-l-4 border-l-blue-500">
+                <h4 class="text-lg font-bold text-white flex items-center gap-2">
+                    <i data-lucide="sparkles" class="w-5 h-5 text-yellow-400"></i> Keunggulan Utama
+                </h4>
+                <div class="space-y-4 text-sm">
+                    <div class="flex items-start gap-3">
+                        <div class="p-2 rounded-lg bg-blue-500/10 text-blue-400 mt-0.5"><i data-lucide="code" class="w-4 h-4"></i></div>
+                        <div>
+                            <div class="font-semibold text-white">Full-cycle Development</div>
+                            <div class="text-xs text-slate-400">Mampu bekerja pada front-end maupun back-end arsitektur.</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="p-2 rounded-lg bg-emerald-500/10 text-emerald-400 mt-0.5"><i data-lucide="check-circle" class="w-4 h-4"></i></div>
+                        <div>
+                            <div class="font-semibold text-white">Quality Assurance & Detail</div>
+                            <div class="text-xs text-slate-400">Fokus pada kualitas kode, kestabilan logika, dan pengujian alur bisnis.</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="p-2 rounded-lg bg-purple-500/10 text-purple-400 mt-0.5"><i data-lucide="users" class="w-4 h-4"></i></div>
+                        <div>
+                            <div class="font-semibold text-white">Komunikasi & Adaptabilitas</div>
+                            <div class="text-xs text-slate-400">Terbiasa bekerja mandiri maupun kolaborasi tim lintas fungsi.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-2">Riwayat Karier</h2>
+            <h3 class="text-3xl font-extrabold text-white">Pengalaman Kerja</h3>
+        </div>
+
+        <div class="max-w-3xl mx-auto">
+            <div class="relative pl-6 sm:pl-8 border-l border-slate-700 space-y-12">
+                <!-- Timeline Item 1 -->
+                <div class="relative group">
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-blue-500 border-4 border-[#0b0f19] group-hover:scale-125 transition-transform"></div>
+                    
+                    <div class="glass-card rounded-2xl p-6 sm:p-7 hover:border-slate-700 transition-all">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">Web Developer Intern</h4>
+                                <div class="text-sm font-medium text-cyan-400">PT. Profescipta Wahanateknik</div>
+                            </div>
+                            <span class="inline-flex items-center text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-medium w-fit">
+                                <i data-lucide="calendar" class="w-3 h-3 mr-1"></i> Okt 2025 – Apr 2026
+                            </span>
+                        </div>
+                        <div class="text-xs text-slate-400 mb-4 flex items-center gap-1">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Jakarta Timur, DKI Jakarta, Indonesia
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
+                            <li>Menyelesaikan pelatihan intensif SQL Server, MySQL, dan T-SQL mencakup pembuatan database/tabel, back-up-restore, operasi CRUD, stored procedure, berbagai jenis JOIN, PIVOT table, serta pemformatan data numerik.</li>
+                            <li>Membangun proyek berbasis ADO.NET dengan konfigurasi connection string dan penggunaan sqlTransaction, DataSet, ExecuteReader, ExecuteNonQuery, serta ExecuteScalar.</li>
+                            <li>Mengembangkan komponen antarmuka web dan tampilan data interaktif menggunakan ASP.NET core dan Telerik UI (Kendo Grid).</li>
+                            <li>Membangun antarmuka web dan kontrol form interaktif dengan penataan stylesheet serta mengkonfigurasi Kendo Grid.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-700/50">
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">C#</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">.NET</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">OOP</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">Team Collaboration</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">ASP.NET</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-2">Portofolio & Karya</h2>
+            <h3 class="text-3xl font-extrabold text-white">Proyek Pilihan</h3>
+            <p class="text-sm text-slate-400 mt-2 max-w-xl mx-auto">
+                Beberapa implementasi sistem dan aplikasi yang memadukan rekayasa sistem informasi, pengujian sistem, dan pengalaman pengguna.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Project 1 -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-1 transition-all duration-300">
+                <div class="h-44 bg-gradient-to-tr from-slate-800 to-blue-950 p-6 flex flex-col justify-end relative overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-blue-600/30 text-blue-300 text-[10px] uppercase font-bold tracking-wider px-2 py-1 rounded border border-blue-500/30">Enterprise & ERP</div>
+                    <i data-lucide="layers" class="w-10 h-10 text-blue-400 mb-2"></i>
+                    <h4 class="text-lg font-bold text-white">Implementasi Modul ERP Odoo</h4>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+                            Konfigurasi dan pengujian alur bisnis proses Enterprise Resource Planning (ERP) mencakup manajemen inventaris, penjualan, serta pelaporan otomatis sesuai kebutuhan operasional.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">ERP Odoo</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">Business Process</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">System Analysis</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between text-xs font-medium">
+                        <span class="text-emerald-400 flex items-center gap-1"><i data-lucide="check" class="w-3.5 h-3.5"></i> Profisiensi Terverifikasi</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-1 transition-all duration-300">
+                <div class="h-44 bg-gradient-to-tr from-slate-800 to-purple-950 p-6 flex flex-col justify-end relative overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-purple-600/30 text-purple-300 text-[10px] uppercase font-bold tracking-wider px-2 py-1 rounded border border-purple-500/30">C# & Backend</div>
+                    <i data-lucide="cpu" class="w-10 h-10 text-purple-400 mb-2"></i>
+                    <h4 class="text-lg font-bold text-white">Aplikasi Manajemen Berbasis C#</h4>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+                            Pengembangan aplikasi sistem terstruktur dengan arsitektur berorientasi objek (OOP) menggunakan C#. Menyediakan pengolahan data terpusat, validasi input, dan struktur modular.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">C#</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">.NET Framework</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">OOP</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">CRUD Engine</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between text-xs font-medium">
+                        <span class="text-blue-400 flex items-center gap-1"><i data-lucide="terminal" class="w-3.5 h-3.5"></i> Backend Architecture</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-1 transition-all duration-300">
+                <div class="h-44 bg-gradient-to-tr from-slate-800 to-emerald-950 p-6 flex flex-col justify-end relative overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-emerald-600/30 text-emerald-300 text-[10px] uppercase font-bold tracking-wider px-2 py-1 rounded border border-emerald-500/30">QA & Analysis</div>
+                    <i data-lucide="shield-check" class="w-10 h-10 text-emerald-400 mb-2"></i>
+                    <h4 class="text-lg font-bold text-white">Quality Assurance & Analisis Sistem</h4>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+                            Penyusunan skenario pengujian fungsional (test cases), pelacakan bug, serta analisis alur data sesuai standar kompetensi sertifikasi <strong>Program Analyst BNSP</strong>.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">Quality Assurance</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">Test Case Design</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">BNSP Certified</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between text-xs font-medium">
+                        <span class="text-emerald-400 flex items-center gap-1"><i data-lucide="award" class="w-3.5 h-3.5"></i> Sertifikasi BNSP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-2">Kemampuan</h2>
+            <h3 class="text-3xl font-extrabold text-white">Keahlian & Kompetensi</h3>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Skill Group 1 -->
+            <div class="glass-card rounded-2xl p-6">
+                <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-4">
+                    <i data-lucide="layout" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-lg font-bold text-white mb-2">Development & Coding</h4>
+                <p class="text-xs text-slate-400 mb-4">Keahlian pengembangan antarmuka dan logika backend aplikasi.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">HTML & CSS</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Front-end Development</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Backend Development</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">C# & OOP</span>
+                </div>
+            </div>
+
+            <!-- Skill Group 2 -->
+            <div class="glass-card rounded-2xl p-6">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-4">
+                    <i data-lucide="shield-alert" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-lg font-bold text-white mb-2">QA & Analisis Sistem</h4>
+                <p class="text-xs text-slate-400 mb-4">Pengujian fungsionalitas dan pemodelan proses bisnis terstruktur.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Quality Assurance (QA)</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Program Analyst (BNSP)</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">ERP Odoo Proficiency</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">System Flow & Testing</span>
+                </div>
+            </div>
+
+            <!-- Skill Group 3 -->
+            <div class="glass-card rounded-2xl p-6 sm:col-span-2 lg:col-span-1">
+                <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-4">
+                    <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-lg font-bold text-white mb-2">Soft Skills & Tools</h4>
+                <p class="text-xs text-slate-400 mb-4">Kolaborasi tim, produktivitas, dan komunikasi efektif.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Problem Solving</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Teamwork & Adaptasi</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Microsoft Office</span>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700/60">Komunikasi Klien</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-2">Pendidikan</h2>
+            <h3 class="text-3xl font-extrabold text-white">Pendidikan Formal</h3>
+        </div>
+
+        <div class="max-w-2xl mx-auto">
+            <div class="glass-card rounded-2xl p-6 sm:p-8 hover:border-blue-500/40 transition-all">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                    <div>
+                        <div class="font-bold text-white text-xl">S1 - Sistem Informasi</div>
+                        <div class="text-sm text-cyan-400 font-medium">Universitas Bina Sarana Informatika</div>
+                    </div>
+                    <span class="inline-flex items-center text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-medium w-fit">
+                        2022 - 2026
+                    </span>
+                </div>
+                <div class="text-xs text-slate-400 mb-4 flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Kota Bekasi, Jawa Barat, Indonesia
+                </div>
+                <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-blue-500/10 text-blue-400 text-xs font-semibold">
+                    <i data-lucide="star" class="w-4 h-4 fill-current"></i> IPK: 3.47 / 4.00
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Training Section (With Certificate Image Templates) -->
+    <section id="certifications" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-2">Kredensial & Bukti Fisik</h2>
+            <h3 class="text-3xl font-extrabold text-white">Sertifikasi & Pelatihan Resmi</h3>
+            <p class="text-sm text-slate-400 mt-2 max-w-xl mx-auto">
+                Daftar sertifikat kompetensi profesional. Klik tombol <strong>Lihat Sertifikat</strong> atau gambarnya untuk memperbesar.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <!-- Sertifikasi 1: BNSP Program Analyst -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col group hover:border-blue-500/40 transition-all duration-300">
+                <!-- Image Container with Modal Trigger -->
+                <div class="relative h-56 bg-slate-900 border-b border-slate-800 overflow-hidden cursor-pointer group" onclick="openCertModal('assets/certificates/bnsp-program-analyst.jpg', 'Program Analyst - BNSP')">
+                    <!-- Image Tag with Graceful Fallback if image not yet placed -->
+                    <img src="assets/certificates/bnsp-program-analyst.jpg" 
+                         alt="Sertifikat Program Analyst BNSP" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    
+                    <!-- Fallback Placeholder Template -->
+                    <div class="hidden absolute inset-0 bg-gradient-to-br from-slate-900 to-blue-950 flex flex-col items-center justify-center p-6 text-center">
+                        <div class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center mb-2">
+                            <i data-lucide="image" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-white">Template Gambar Sertifikat</span>
+                        <span class="text-[11px] text-slate-400 mt-1">Letakkan: <code>assets/certificates/bnsp-program-analyst.jpg</code></span>
+                    </div>
+
+                    <!-- Badge & Zoom Overlay -->
+                    <div class="absolute top-3 left-3 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md shadow">
+                        Sertifikasi Profesi
+                    </div>
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="px-3 py-1.5 rounded-lg bg-black/70 text-white text-xs font-medium flex items-center gap-1.5">
+                            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Perbesar Gambar
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-bold text-white">Program Analyst</h4>
+                            <span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-medium">2025 - 2028</span>
+                        </div>
+                        <div class="text-xs font-semibold text-emerald-400 mb-3">
+                            Badan Nasional Sertifikasi Profesi (BNSP)
+                        </div>
+                        <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                            Sertifikasi pengakuan standar kompetensi kerja nasional bidang analisis program, rekayasa kebutuhan sistem, dan perancangan alur software terstruktur.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between">
+                        <button onclick="openCertModal('assets/certificates/bnsp-program-analyst.jpg', 'Program Analyst - BNSP')" class="text-xs text-blue-400 hover:text-blue-300 font-medium flex items-center gap-1">
+                            <i data-lucide="eye" class="w-3.5 h-3.5"></i> Pratinjau Sertifikat
+                        </button>
+                        <span class="text-[11px] text-slate-500">Masa Berlaku: 3 Tahun</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sertifikasi 2: TOEFL Prediction Test -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col group hover:border-cyan-500/40 transition-all duration-300">
+                <!-- Image Container with Modal Trigger -->
+                <div class="relative h-56 bg-slate-900 border-b border-slate-800 overflow-hidden cursor-pointer group" onclick="openCertModal('assets/certificates/toefl-prediction.jpg', 'TOEFL Prediction Test - Lembaga Bahasa UBSI')">
+                    <img src="assets/certificates/toefl-prediction.jpg" 
+                         alt="Sertifikat TOEFL Prediction Test" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    
+                    <!-- Fallback Placeholder Template -->
+                    <div class="hidden absolute inset-0 bg-gradient-to-br from-slate-900 to-cyan-950 flex flex-col items-center justify-center p-6 text-center">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center mb-2">
+                            <i data-lucide="image" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-white">Template Gambar Sertifikat</span>
+                        <span class="text-[11px] text-slate-400 mt-1">Letakkan: <code>assets/certificates/toefl-prediction.jpg</code></span>
+                    </div>
+
+                    <div class="absolute top-3 left-3 bg-cyan-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md shadow">
+                        Kemahiran Bahasa
+                    </div>
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="px-3 py-1.5 rounded-lg bg-black/70 text-white text-xs font-medium flex items-center gap-1.5">
+                            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Perbesar Gambar
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-bold text-white">TOEFL Prediction Test</h4>
+                            <span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-medium">2026 - 2029</span>
+                        </div>
+                        <div class="text-xs font-semibold text-cyan-400 mb-3">
+                            Lembaga Bahasa Universitas Bina Sarana Informatika
+                        </div>
+                        <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                            Uji kecakapan bahasa Inggris profesional mencakup keterampilan *Listening Comprehension*, *Structure & Written Expression*, serta *Reading Comprehension*.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between">
+                        <button onclick="openCertModal('assets/certificates/toefl-prediction.jpg', 'TOEFL Prediction Test - Lembaga Bahasa UBSI')" class="text-xs text-blue-400 hover:text-blue-300 font-medium flex items-center gap-1">
+                            <i data-lucide="eye" class="w-3.5 h-3.5"></i> Pratinjau Sertifikat
+                        </button>
+                        <span class="text-[11px] text-slate-500">Masa Berlaku: 3 Tahun</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sertifikasi 3: Uji Profisiensi ERP Odoo -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col group hover:border-emerald-500/40 transition-all duration-300">
+                <!-- Image Container with Modal Trigger -->
+                <div class="relative h-56 bg-slate-900 border-b border-slate-800 overflow-hidden cursor-pointer group" onclick="openCertModal('assets/certificates/erp-odoo.jpg', 'Uji Profisiensi ERP Odoo - PT. Jidoka System Indonesia')">
+                    <img src="assets/certificates/erp-odoo.jpg" 
+                         alt="Sertifikat ERP Odoo" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    
+                    <!-- Fallback Placeholder Template -->
+                    <div class="hidden absolute inset-0 bg-gradient-to-br from-slate-900 to-emerald-950 flex flex-col items-center justify-center p-6 text-center">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-2">
+                            <i data-lucide="image" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-white">Template Gambar Sertifikat</span>
+                        <span class="text-[11px] text-slate-400 mt-1">Letakkan: <code>assets/certificates/erp-odoo.jpg</code></span>
+                    </div>
+
+                    <div class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md shadow">
+                        Uji Profisiensi ERP
+                    </div>
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="px-3 py-1.5 rounded-lg bg-black/70 text-white text-xs font-medium flex items-center gap-1.5">
+                            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Perbesar Gambar
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-bold text-white">Uji Profisiensi ERP "Odoo"</h4>
+                            <span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-medium">Jan 2026</span>
+                        </div>
+                        <div class="text-xs font-semibold text-emerald-400 mb-3">
+                            PT. Jidoka System Indonesia
+                        </div>
+                        <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                            Sertifikasi penguasaan sistem ERP Odoo meliputi implementasi proses rantai pasok (Supply Chain), operasional penjualan, dan pembukuan data akuntansi.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between">
+                        <button onclick="openCertModal('assets/certificates/erp-odoo.jpg', 'Uji Profisiensi ERP Odoo - PT. Jidoka System Indonesia')" class="text-xs text-blue-400 hover:text-blue-300 font-medium flex items-center gap-1">
+                            <i data-lucide="eye" class="w-3.5 h-3.5"></i> Pratinjau Sertifikat
+                        </button>
+                        <span class="text-[11px] text-slate-500">Pelatihan Khusus Industri</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sertifikasi 4: IT BootCamp Software Development -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col group hover:border-purple-500/40 transition-all duration-300">
+                <!-- Image Container with Modal Trigger -->
+                <div class="relative h-56 bg-slate-900 border-b border-slate-800 overflow-hidden cursor-pointer group" onclick="openCertModal('assets/certificates/bootcamp-software-dev.jpg', 'IT Bootcamp Software Development - UBSI')">
+                    <img src="assets/certificates/bootcamp-software-dev.jpg" 
+                         alt="Sertifikat IT Bootcamp" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    
+                    <!-- Fallback Placeholder Template -->
+                    <div class="hidden absolute inset-0 bg-gradient-to-br from-slate-900 to-purple-950 flex flex-col items-center justify-center p-6 text-center">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center mb-2">
+                            <i data-lucide="image" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-white">Template Gambar Sertifikat</span>
+                        <span class="text-[11px] text-slate-400 mt-1">Letakkan: <code>assets/certificates/bootcamp-software-dev.jpg</code></span>
+                    </div>
+
+                    <div class="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md shadow">
+                        Bootcamp & Pelatihan
+                    </div>
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="px-3 py-1.5 rounded-lg bg-black/70 text-white text-xs font-medium flex items-center gap-1.5">
+                            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Perbesar Gambar
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-bold text-white">IT BootCamp "Software Development"</h4>
+                            <span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-medium">Mei 2024</span>
+                        </div>
+                        <div class="text-xs font-semibold text-purple-400 mb-3">
+                            Universitas Bina Sarana Informatika
+                        </div>
+                        <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                            Program pelatihan intensif mengenai siklus rekayasa perangkat lunak (SDLC), penerapan konsep OOP, serta pembuatan modul aplikasi berbasis web.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between">
+                        <button onclick="openCertModal('assets/certificates/bootcamp-software-dev.jpg', 'IT Bootcamp Software Development - UBSI')" class="text-xs text-blue-400 hover:text-blue-300 font-medium flex items-center gap-1">
+                            <i data-lucide="eye" class="w-3.5 h-3.5"></i> Pratinjau Sertifikat
+                        </button>
+                        <span class="text-[11px] text-slate-500">Intensive Bootcamp</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modal Pratinjau Sertifikat (Lightbox) -->
+    <div id="certModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="relative max-w-4xl w-full bg-slate-900 border border-slate-700 rounded-2xl overflow-hidden shadow-2xl flex flex-col">
+            <!-- Modal Header -->
+            <div class="p-4 border-b border-slate-800 flex items-center justify-between">
+                <h4 id="certModalTitle" class="text-sm sm:text-base font-bold text-white truncate pr-4">Pratinjau Sertifikat</h4>
+                <button onclick="closeCertModal()" class="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <!-- Modal Body -->
+            <div class="p-4 flex items-center justify-center max-h-[75vh] overflow-auto bg-slate-950">
+                <img id="certModalImg" src="" alt="Pratinjau Sertifikat" class="max-h-[70vh] w-auto object-contain rounded-lg shadow-lg">
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+        <div class="glass-card rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden border border-blue-500/20">
+            <div class="absolute inset-0 bg-gradient-to-b from-blue-600/10 to-transparent pointer-events-none"></div>
+            
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-3">Mari Terhubung!</h2>
+            <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto mb-8">
+                Saya selalu terbuka untuk peluang kerja sebagai Technical Writer, Quality Assurance, maupun posisi relevan lainnya. Jangan ragu untuk berdiskusi!
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="mailto:kingrafi836@gmail.com" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium transition-all shadow-lg shadow-blue-600/30 flex items-center gap-2 text-sm">
+                    <i data-lucide="mail" class="w-4 h-4"></i> kingrafi836@gmail.com
+                </a>
+                <a href="https://wa.me/6289528433127" target="_blank" class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-medium transition-all shadow-lg shadow-emerald-600/30 flex items-center gap-2 text-sm">
+                    <i data-lucide="phone" class="w-4 h-4"></i> +62 895-2843-3127
+                </a>
+            </div>
+
+            <div class="mt-8 pt-8 border-t border-slate-800 text-xs text-slate-400">
+                Alamat: Perum Mutiara Bekasi Jaya Blok L-7 NO.7 RT08/RW09, Kab. Bekasi, Jawa Barat
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-8 px-4 text-center text-xs text-slate-500">
+        <p>&copy; 2026 Muhammad Ihsan Rafi Ardhiansyah. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Inisialisasi ikon
+        lucide.createIcons();
+
+        // Fungsi Modal Lightbox Sertifikat
+        function openCertModal(imageSrc, title) {
+            const modal = document.getElementById('certModal');
+            const modalImg = document.getElementById('certModalImg');
+            const modalTitle = document.getElementById('certModalTitle');
+            
+            modalImg.src = imageSrc;
+            modalTitle.textContent = title;
+            modal.classList.remove('hidden');
+        }
+
+        function closeCertModal() {
+            document.getElementById('certModal').classList.add('hidden');
+        }
+
+        // Tutup modal jika klik di luar area konten
+        document.getElementById('certModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeCertModal();
+            }
+        });
+
+        // Tutup dengan tombol Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeCertModal();
+            }
+        });
+    </script>
+</body>
+</html>
