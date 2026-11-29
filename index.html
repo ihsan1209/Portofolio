@@ -48,8 +48,15 @@
     <!-- Navigation Bar -->
     <nav class="fixed top-0 left-0 right-0 z-50 glass-card bg-opacity-80 transition-all border-b border-slate-800">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="#" class="text-xl font-bold tracking-tight flex items-center gap-2">
-                <span class="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-600 to-cyan-400 flex items-center justify-center text-white text-sm font-black shadow-lg shadow-blue-500/30">IR</span>
+            <a href="#" class="text-xl font-bold tracking-tight flex items-center gap-2.5">
+                <!-- Mini Profile Avatar on Navbar -->
+                <div class="relative w-9 h-9 rounded-full overflow-hidden border border-blue-500/50 shadow-md shadow-blue-500/20 bg-slate-800 flex items-center justify-center">
+                    <img src="assets/profile/profile.jpg" 
+                         alt="Ihsan Rafi" 
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
+                         class="w-full h-full object-cover">
+                    <span class="hidden w-full h-full bg-gradient-to-tr from-blue-600 to-cyan-400 items-center justify-center text-white text-xs font-black">IR</span>
+                </div>
                 <span class="gradient-text font-extrabold hidden sm:inline">Ihsan Rafi</span>
             </a>
             <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
@@ -74,19 +81,50 @@
         <div class="absolute top-1/3 left-1/3 -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-purple-600/15 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-4xl mx-auto text-center relative z-10">
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/60 text-xs sm:text-sm text-cyan-400 mb-6 font-medium shadow-inner">
+
+            <!-- PROFILE PHOTO TEMPLATE -->
+            <div class="mb-6 flex justify-center">
+                <div class="relative group">
+                    <!-- Glowing Gradient Ring behind photo -->
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 via-cyan-400 to-indigo-600 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                    
+                    <!-- Profile Image Wrapper -->
+                    <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border-4 border-slate-900 bg-slate-800 shadow-2xl flex items-center justify-center">
+                        <img id="userProfileImg" 
+                             src="assets/profile/profile.jpg" 
+                             alt="Muhammad Ihsan Rafi Ardhiansyah" 
+                             onerror="this.style.display='none'; document.getElementById('profilePlaceholder').style.display='flex';" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        
+                        <!-- Fallback Placeholder jika foto belum diletakkan -->
+                        <div id="profilePlaceholder" style="display:none;" class="w-full h-full bg-gradient-to-br from-slate-800 via-slate-900 to-blue-950 flex flex-col items-center justify-center p-3 text-center">
+                            <i data-lucide="user" class="w-12 h-12 text-blue-400 mb-1"></i>
+                            <span class="text-[11px] font-semibold text-slate-200">Foto Profil</span>
+                            <span class="text-[9px] text-cyan-400 mt-0.5">assets/profile/profile.jpg</span>
+                        </div>
+                    </div>
+
+                    <!-- Online/Status Badge -->
+                    <div class="absolute bottom-2 right-2 sm:bottom-3 sm:right-3 w-6 h-6 rounded-full bg-slate-900 flex items-center justify-center border border-slate-700 shadow-md" title="Tersedia untuk kerja">
+                        <span class="w-3.5 h-3.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/60 text-xs sm:text-sm text-cyan-400 mb-4 font-medium shadow-inner">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
                 <span>Lulusan S1 Sistem Informasi • Open to Work</span>
             </div>
+
             <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-tight mb-4">
                 Halo, Saya <br class="sm:hidden">
-                <span class="gradient-text">Muhammad Ihsan Rafi Ardhiansyah.</span>
+                <span class="gradient-text">Muhammad Ihsan Rafi A.</span>
             </h1>
             <p class="text-lg sm:text-xl text-slate-300 font-medium mb-4">
-                Technical Writer & Quality Assurance Enthusiast
+                Software Developer & Quality Assurance Enthusiast
             </p>
             <p class="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto leading-relaxed mb-8">
-                Lulusan S1 Sistem Informasi dari Universitas Bina Sarana Informatika dengan pengalaman magang sebagai Web Developer Intern. Berorientasi pada pemecahan masalah bisnis melalui solusi software yang efisien, terstruktur, dan teruji kualitasnya.
+                Lulusan S1 Sistem Informasi dari Universitas Bina Sarana Informatika dengan pengalaman magang sebagai Intern Developer. Berorientasi pada pemecahan masalah bisnis melalui solusi software yang efisien, terstruktur, dan teruji kualitasnya.
             </p>
             <div class="flex flex-wrap items-center justify-center gap-4">
                 <a href="#projects" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium transition-all shadow-lg shadow-blue-600/30 flex items-center gap-2">
@@ -109,7 +147,7 @@
                 </div>
                 <div class="p-4 glass-card rounded-xl">
                     <div class="text-2xl font-bold text-blue-400 mb-0.5">6 Bulan</div>
-                    <div class="text-xs text-slate-400">Web Developern Intern C# & ERP</div>
+                    <div class="text-xs text-slate-400">Magang Developer C# & ERP</div>
                 </div>
                 <div class="p-4 glass-card rounded-xl">
                     <div class="text-2xl font-bold text-emerald-400 mb-0.5">Full Stack</div>
@@ -200,7 +238,7 @@
                     <div class="glass-card rounded-2xl p-6 sm:p-7 hover:border-slate-700 transition-all">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h4 class="text-xl font-bold text-white">Web Developer Intern</h4>
+                                <h4 class="text-xl font-bold text-white">Intern Developer</h4>
                                 <div class="text-sm font-medium text-cyan-400">PT. Profescipta Wahanateknik</div>
                             </div>
                             <span class="inline-flex items-center text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-medium w-fit">
@@ -211,17 +249,16 @@
                             <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Jakarta Timur, DKI Jakarta, Indonesia
                         </div>
                         <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
-                            <li>Menyelesaikan pelatihan intensif SQL Server, MySQL, dan T-SQL mencakup pembuatan database/tabel, back-up-restore, operasi CRUD, stored procedure, berbagai jenis JOIN, PIVOT table, serta pemformatan data numerik.</li>
-                            <li>Membangun proyek berbasis ADO.NET dengan konfigurasi connection string dan penggunaan sqlTransaction, DataSet, ExecuteReader, ExecuteNonQuery, serta ExecuteScalar.</li>
-                            <li>Mengembangkan komponen antarmuka web dan tampilan data interaktif menggunakan ASP.NET core dan Telerik UI (Kendo Grid).</li>
-                            <li>Membangun antarmuka web dan kontrol form interaktif dengan penataan stylesheet serta mengkonfigurasi Kendo Grid.</li>
+                            <li>Terlibat dalam pengembangan proyek perangkat lunak dan komunikasi aktif antar anggota tim guna memastikan deliverable sesuai ekspektasi klien.</li>
+                            <li>Mendalami dan mengimplementasikan fundamental bahasa pemrograman <strong>C# (.NET Framework)</strong> dalam arsitektur aplikasi berbasis enterprise.</li>
+                            <li>Mempelajari implementasi alur bisnis, standarisasi kode, serta best practices dokumentasi dan pengujian perangkat lunak.</li>
                         </ul>
                         <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-700/50">
                             <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">C#</span>
                             <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">.NET</span>
                             <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">OOP</span>
                             <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">Team Collaboration</span>
-                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">ASP.NET</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 font-medium">Client Delivery</span>
                         </div>
                     </div>
                 </div>
@@ -643,7 +680,7 @@
             
             <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-3">Mari Terhubung!</h2>
             <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto mb-8">
-                Saya selalu terbuka untuk peluang kerja sebagai Technical Writer, Quality Assurance, maupun posisi relevan lainnya. Jangan ragu untuk berdiskusi!
+                Saya selalu terbuka untuk peluang kerja sebagai Software Developer, Quality Assurance, maupun posisi relevan lainnya. Jangan ragu untuk berdiskusi!
             </p>
 
             <div class="flex flex-wrap items-center justify-center gap-4">
@@ -656,7 +693,7 @@
             </div>
 
             <div class="mt-8 pt-8 border-t border-slate-800 text-xs text-slate-400">
-                Alamat: Perum Mutiara Bekasi Jaya Blok L-7 NO.7 RT08/RW09, Kab. Bekasi, Jawa Barat
+                Alamat: Perum Mutiara Bekasi Jaya Blok I-7 NO.7 RT08/RW09, Kab. Bekasi, Jawa Barat
             </div>
         </div>
     </section>
@@ -664,6 +701,7 @@
     <!-- Footer -->
     <footer class="border-t border-slate-800 py-8 px-4 text-center text-xs text-slate-500">
         <p>&copy; 2026 Muhammad Ihsan Rafi Ardhiansyah. All rights reserved.</p>
+        <p class="mt-1">Dibuat dengan Tailwind CSS & Modern Web Architecture.</p>
     </footer>
 
     <!-- Scripts -->
