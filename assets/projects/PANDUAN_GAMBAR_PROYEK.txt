@@ -1,0 +1,7 @@
+Tempatkan file screenshot hasil karya/proyek Anda di folder ini:
+1. odoo-erp.jpg (Screenshot modul/dashboard ERP Odoo)
+2. csharp-app.jpg (Screenshot antarmuka aplikasi C# / kode arsitektur)
+3. qa-testcase.jpg (Screenshot skenario pengujian / bug report / matrix testing)
+
+Format yang didukung: .jpg atau .png
+Ukuran rasio rekomendasi: 16:9 (Landscape)
