@@ -43,27 +43,47 @@
         }
     </style>
 </head>
-<body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-blue-500 selection:text-white lg:pl-64">
+<body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-blue-500 selection:text-white">
 
-    <!-- Mobile Top Bar -->
-    <header class="lg:hidden fixed top-0 left-0 right-0 z-40 glass-card border-b border-slate-800 h-16 px-4 flex items-center justify-between">
-        <a href="#" class="text-lg font-bold tracking-tight flex items-center gap-2.5">
-            <div class="relative w-8 h-8 rounded-full overflow-hidden border border-blue-500/50 bg-slate-800 flex items-center justify-center">
-                <img src="assets/profile/profile.jpg" alt="Ihsan Rafi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover">
-                <span class="hidden w-full h-full bg-gradient-to-tr from-blue-600 to-cyan-400 items-center justify-center text-white text-xs font-black">IR</span>
+    <!-- Top Navigation Bar (Desktop & Mobile) -->
+    <header class="fixed top-0 left-0 right-0 z-40 glass-card border-b border-slate-800 h-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between">
+            <a href="#" class="text-lg sm:text-xl font-bold tracking-tight flex items-center gap-2.5">
+                <div class="relative w-9 h-9 rounded-full overflow-hidden border border-blue-500/50 shadow-md shadow-blue-500/20 bg-slate-800 flex items-center justify-center">
+                    <img src="assets/profile/profile.jpg" alt="Ihsan Rafi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover">
+                    <span class="hidden w-full h-full bg-gradient-to-tr from-blue-600 to-cyan-400 items-center justify-center text-white text-xs font-black">IR</span>
+                </div>
+                <span class="gradient-text font-extrabold">Ihsan Rafi</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-blue-400 transition-colors">Tentang</a>
+                <a href="#experience" class="hover:text-blue-400 transition-colors">Pengalaman</a>
+                <a href="#projects" class="hover:text-blue-400 transition-colors">Proyek</a>
+                <a href="#skills" class="hover:text-blue-400 transition-colors">Keahlian</a>
+                <a href="#education" class="hover:text-blue-400 transition-colors">Pendidikan</a>
+                <a href="#certifications" class="hover:text-blue-400 transition-colors">Sertifikasi</a>
+                <a href="#contact" class="hover:text-blue-400 transition-colors">Kontak</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="mailto:kingrafi836@gmail.com" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-medium rounded-full bg-blue-600 hover:bg-blue-500 text-white transition-all shadow-md shadow-blue-600/30">
+                    <i data-lucide="mail" class="w-4 h-4"></i> Hubungi Saya
+                </a>
+                <!-- Mobile Hamburger Button -->
+                <button onclick="toggleSidebar()" class="lg:hidden p-2 rounded-lg bg-slate-800/80 border border-slate-700 text-slate-200 hover:text-white" aria-label="Buka Menu">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
             </div>
-            <span class="gradient-text font-extrabold">Ihsan Rafi</span>
-        </a>
-        <button onclick="toggleSidebar()" class="p-2 rounded-lg bg-slate-800/80 border border-slate-700 text-slate-200 hover:text-white" aria-label="Buka Menu">
-            <i data-lucide="menu" class="w-5 h-5"></i>
-        </button>
+        </div>
     </header>
 
     <!-- Mobile Sidebar Backdrop -->
     <div id="sidebarBackdrop" onclick="closeSidebar()" class="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm hidden lg:hidden"></div>
 
-    <!-- Sidebar Navigation -->
-    <aside id="sidebar" class="fixed top-0 left-0 bottom-0 z-50 w-64 glass-card border-r border-slate-800 flex flex-col justify-between p-5 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out">
+    <!-- Mobile Sidebar Navigation -->
+    <aside id="sidebar" class="lg:hidden fixed top-0 left-0 bottom-0 z-50 w-64 glass-card border-r border-slate-800 flex flex-col justify-between p-5 transform -translate-x-full transition-transform duration-300 ease-in-out">
         <div>
             <!-- Brand / Profile Header -->
             <div class="flex items-center justify-between mb-6 pb-5 border-b border-slate-800">
