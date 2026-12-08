@@ -43,36 +43,83 @@
         }
     </style>
 </head>
-<body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-blue-500 selection:text-white">
+<body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-blue-500 selection:text-white lg:pl-64">
 
-    <!-- Navigation Bar -->
-    <nav class="fixed top-0 left-0 right-0 z-50 glass-card bg-opacity-80 transition-all border-b border-slate-800">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="#" class="text-xl font-bold tracking-tight flex items-center gap-2.5">
-                <!-- Mini Profile Avatar on Navbar -->
-                <div class="relative w-9 h-9 rounded-full overflow-hidden border border-blue-500/50 shadow-md shadow-blue-500/20 bg-slate-800 flex items-center justify-center">
-                    <img src="assets/profile/profile.jpg" 
-                         alt="Ihsan Rafi" 
-                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
-                         class="w-full h-full object-cover">
-                    <span class="hidden w-full h-full bg-gradient-to-tr from-blue-600 to-cyan-400 items-center justify-center text-white text-xs font-black">IR</span>
-                </div>
-                <span class="gradient-text font-extrabold hidden sm:inline">Ihsan Rafi</span>
-            </a>
-            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
-                <a href="#about" class="hover:text-blue-400 transition-colors">Tentang</a>
-                <a href="#experience" class="hover:text-blue-400 transition-colors">Pengalaman</a>
-                <a href="#projects" class="hover:text-blue-400 transition-colors">Proyek</a>
-                <a href="#skills" class="hover:text-blue-400 transition-colors">Keahlian</a>
-                <a href="#education" class="hover:text-blue-400 transition-colors">Pendidikan</a>
-                <a href="#certifications" class="hover:text-blue-400 transition-colors">Sertifikasi</a>
-                <a href="#contact" class="hover:text-blue-400 transition-colors">Kontak</a>
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden fixed top-0 left-0 right-0 z-40 glass-card border-b border-slate-800 h-16 px-4 flex items-center justify-between">
+        <a href="#" class="text-lg font-bold tracking-tight flex items-center gap-2.5">
+            <div class="relative w-8 h-8 rounded-full overflow-hidden border border-blue-500/50 bg-slate-800 flex items-center justify-center">
+                <img src="assets/profile/profile.jpg" alt="Ihsan Rafi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover">
+                <span class="hidden w-full h-full bg-gradient-to-tr from-blue-600 to-cyan-400 items-center justify-center text-white text-xs font-black">IR</span>
             </div>
-            <a href="mailto:kingrafi836@gmail.com" class="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-medium rounded-full bg-blue-600 hover:bg-blue-500 text-white transition-all shadow-md shadow-blue-600/30">
-                <i data-lucide="mail" class="w-4 h-4"></i> Hubungi Saya
+            <span class="gradient-text font-extrabold">Ihsan Rafi</span>
+        </a>
+        <button onclick="toggleSidebar()" class="p-2 rounded-lg bg-slate-800/80 border border-slate-700 text-slate-200 hover:text-white" aria-label="Buka Menu">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+    </header>
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebarBackdrop" onclick="closeSidebar()" class="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm hidden lg:hidden"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="fixed top-0 left-0 bottom-0 z-50 w-64 glass-card border-r border-slate-800 flex flex-col justify-between p-5 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out">
+        <div>
+            <!-- Brand / Profile Header -->
+            <div class="flex items-center justify-between mb-6 pb-5 border-b border-slate-800">
+                <a href="#" onclick="closeSidebar()" class="flex items-center gap-3">
+                    <div class="relative w-10 h-10 rounded-full overflow-hidden border border-blue-500/50 shadow-md shadow-blue-500/20 bg-slate-800 flex items-center justify-center shrink-0">
+                        <img src="assets/profile/profile.jpg" alt="Ihsan Rafi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover">
+                        <span class="hidden w-full h-full bg-gradient-to-tr from-blue-600 to-cyan-400 items-center justify-center text-white text-xs font-black">IR</span>
+                    </div>
+                    <div>
+                        <div class="gradient-text font-extrabold text-sm leading-tight">Ihsan Rafi</div>
+                    </div>
+                </a>
+                <button onclick="closeSidebar()" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800" aria-label="Tutup Menu">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="space-y-1.5 text-sm font-medium">
+                <a href="#" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="home" class="w-4 h-4 text-blue-400"></i> Beranda
+                </a>
+                <a href="#about" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="user" class="w-4 h-4 text-cyan-400"></i> Tentang Saya
+                </a>
+                <a href="#experience" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="briefcase" class="w-4 h-4 text-indigo-400"></i> Pengalaman
+                </a>
+                <a href="#projects" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="layers" class="w-4 h-4 text-purple-400"></i> Proyek & Karya
+                </a>
+                <a href="#skills" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="cpu" class="w-4 h-4 text-emerald-400"></i> Keahlian
+                </a>
+                <a href="#education" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="graduation-cap" class="w-4 h-4 text-sky-400"></i> Pendidikan
+                </a>
+                <a href="#certifications" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="award" class="w-4 h-4 text-yellow-400"></i> Sertifikasi
+                </a>
+                <a href="#contact" onclick="closeSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/70 transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4 text-pink-400"></i> Kontak
+                </a>
+            </nav>
+        </div>
+
+        <!-- Sidebar Bottom CTA -->
+        <div class="pt-4 border-t border-slate-800 space-y-2.5">
+            <a href="assets/cv/CV_Muhammad_Ihsan_Rafi.pdf" download="CV_Muhammad_Ihsan_Rafi.pdf" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 transition-all">
+                <i data-lucide="file-down" class="w-4 h-4 text-purple-400"></i> Download CV
+            </a>
+            <a href="mailto:kingrafi836@gmail.com" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold rounded-xl bg-blue-600 hover:bg-blue-500 text-white transition-all shadow-md shadow-blue-600/30">
+                <i data-lucide="send" class="w-4 h-4"></i> Hubungi Saya
             </a>
         </div>
-    </nav>
+    </aside>
 
     <!-- Hero Section -->
     <section class="min-h-screen flex items-center justify-center pt-24 pb-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
@@ -770,6 +817,21 @@
     <script>
         // Inisialisasi ikon
         lucide.createIcons();
+
+        // Fungsi Sidebar Mobile
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const backdrop = document.getElementById('sidebarBackdrop');
+            sidebar.classList.toggle('-translate-x-full');
+            backdrop.classList.toggle('hidden');
+        }
+
+        function closeSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const backdrop = document.getElementById('sidebarBackdrop');
+            sidebar.classList.add('-translate-x-full');
+            backdrop.classList.add('hidden');
+        }
 
         // Fungsi Global Modal Lightbox (untuk Proyek & Sertifikat, mendukung 1 atau banyak gambar)
         function openPreviewModal(imageSrc, title) {
