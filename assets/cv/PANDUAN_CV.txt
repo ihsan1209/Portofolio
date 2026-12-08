@@ -1,0 +1,4 @@
+Tempatkan file CV PDF Anda di folder ini dengan nama:
+CV_Muhammad_Ihsan_Rafi.pdf
+
+Setelah file diletakkan, tombol "Download CV (PDF)" di bagian Kontak akan langsung mengunduh file tersebut.
